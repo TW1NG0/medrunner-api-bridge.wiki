@@ -7,3 +7,5 @@
 - [Where to find your Medrunner API Token](https://github.com/TW1NG0/medrunner-api-bridge/wiki/Where-to-find-your-Medrunner-API-Token)
 
 - [How to setup the Medrunner API Bridge](https://github.com/TW1NG0/medrunner-api-bridge/wiki/How-to-setup-Medrunner-API-Bridge)
+
+- [How ti setup mobile push notifications](https://github.com/TW1NG0/medrunner-api-bridge/wiki/How-to-setup-push-notifications-with-Sinric-Pro)
