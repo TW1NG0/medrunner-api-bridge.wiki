@@ -11,3 +11,5 @@
 ### Making the Medrunner API Bridge control things:
 
 - [How to setup mobile push notifications](https://github.com/TW1NG0/medrunner-api-bridge/wiki/How-to-setup-push-notifications-with-Sinric-Pro)
+
+- [How to connect Medrunner API Bridge to Smart Home Services](https://github.com/TW1NG0/medrunner-api-bridge/wiki/How-to-control-smart-home-devices-with-Medrunner%E2%80%90API%E2%80%90Bridge)
