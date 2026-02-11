@@ -1,1 +1,9 @@
-Welcome to the medrunner-api-bridge wiki!
+# Welcome to the Medrunner API Bridge wiki!
+
+### Guides:
+
+- [How to setup your Sinric Pro Device](https://github.com/TW1NG0/medrunner-api-bridge/wiki/How-to-setup-your-Sinric-Pro-device)
+
+- [Where to find your Medrunner API Token](https://github.com/TW1NG0/medrunner-api-bridge/wiki/Where-to-find-your-Medrunner-API-Token)
+
+- [How to setup the Medrunner API Bridge](https://github.com/TW1NG0/medrunner-api-bridge/wiki/How-to-setup-Medrunner-API-Bridge)
